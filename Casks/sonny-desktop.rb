@@ -5,10 +5,10 @@
 # (gitlab.com/devnw/ci-catalog). DO NOT EDIT: every release overwrites it.
 
 cask "sonny-desktop" do
-  version "0.12.19"
-  sha256 "9fec3e543809452012f42352d7cc7680115cf28c525c756fe2c406158d5920a5"
+  version "0.12.24"
+  sha256 "5fa9140a0449b3940ee21195d69705cf552444571846fbfea967f614a839f122"
 
-  url "https://downloads.codepros.org/sonny/0.12.19/sonny-desktop_0.12.19_darwin_universal.dmg"
+  url "https://downloads.codepros.org/sonny/0.12.24/sonny-desktop_0.12.24_darwin_universal.dmg"
   name "Sonny"
   desc "Desktop app for the Sonny AI coding agent"
   homepage "https://codepros.org/"
@@ -19,6 +19,6 @@ cask "sonny-desktop" do
   app "Sonny.app"
 
   caveats <<~EOS
-    The app bundles its own sonny CLI (and the sonnyd daemon entry point) for the local daemon, and the cask installs the codeprosorg/codepros/sonny formula so sonny and sonnyd are also on your PATH. Uninstalling the cask keeps user data under `~/Library/Application Support/sonny`; remove that directory only when you intentionally want to delete journals, sessions and configuration.
+    Migrating from a DMG install? Quit Sonny, then run brew install --cask --adopt codeprosorg/codepros/sonny-desktop to adopt an existing matching app. If Homebrew reports a different version, move only Sonny.app to a backup location and retry without --adopt; keep the backup until the new app launches. Do not delete your Application Support directory. The app bundles its own sonny CLI (and the sonnyd daemon entry point) for the local daemon, and the cask installs the codeprosorg/codepros/sonny formula so sonny and sonnyd are also on your PATH. Uninstalling the cask keeps user data under `~/Library/Application Support/sonny`; remove that directory only when you intentionally want to delete journals, sessions and configuration.
   EOS
 end

@@ -7,28 +7,28 @@
 class Sonny < Formula
   desc "Interactive CLI and API server for testing prompt packs with LLM providers"
   homepage "https://codepros.org/"
-  version "0.12.26"
+  version "0.12.28"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://downloads.codepros.org/sonny/0.12.26/sonny_0.12.26_darwin_arm64.tar.gz"
-      sha256 "8532daf4ef7f0b71ea10433f755ec83c2276ea243b2ed2b9e2e62999b75a4dbb"
+      url "https://downloads.codepros.org/sonny/0.12.28/sonny_0.12.28_darwin_arm64.tar.gz"
+      sha256 "4b35c74608a0daadc2cfec6c7859dee89dbc289794333624030b4897c5e8b202"
     end
     on_intel do
-      url "https://downloads.codepros.org/sonny/0.12.26/sonny_0.12.26_darwin_amd64.tar.gz"
-      sha256 "db26f060cd72a05e6e5a34707b61c71f67b4fb555597f35c1d143737532bda94"
+      url "https://downloads.codepros.org/sonny/0.12.28/sonny_0.12.28_darwin_amd64.tar.gz"
+      sha256 "30be587786f393a2bcc420353e001a2308341e68c6c208728f18dc70c4210453"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.codepros.org/sonny/0.12.26/sonny_0.12.26_linux_arm64.tar.gz"
-      sha256 "a8dfe27146c6227078cf672b40985626d8c51f2454ebed46692fd8ac535add27"
+      url "https://downloads.codepros.org/sonny/0.12.28/sonny_0.12.28_linux_arm64.tar.gz"
+      sha256 "1049ebd03f0a11e90b4cddfaa43a0350fc0e1a977947d3a6c00e1ecbfc2e9df5"
     end
     on_intel do
-      url "https://downloads.codepros.org/sonny/0.12.26/sonny_0.12.26_linux_amd64.tar.gz"
-      sha256 "c92e8b5bfe9521c78e9da52bfb0cb9fad7a796b3a17344bd93e873a62acdc139"
+      url "https://downloads.codepros.org/sonny/0.12.28/sonny_0.12.28_linux_amd64.tar.gz"
+      sha256 "f4f6e3f14b6be840cf76e0523a9e262bbb5a23de8a3456e78b52394479d08e42"
     end
   end
 
@@ -36,6 +36,7 @@ class Sonny < Formula
     bin.install "sonny"
     bin.install_symlink "sonny" => "sonnyd"
     pkgshare.install "builtin-recipes"
+    pkgshare.install "client-protocol"
   end
 
   test do

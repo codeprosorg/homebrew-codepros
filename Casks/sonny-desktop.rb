@@ -5,10 +5,10 @@
 # (gitlab.com/devnw/ci-catalog). DO NOT EDIT: every release overwrites it.
 
 cask "sonny-desktop" do
-  version "0.12.30"
-  sha256 "d083067a01d93160a55db587080b23dd68e9e79c060196d89721967c7fba504d"
+  version "0.12.31"
+  sha256 "ea2a19416501dd0ca9f43a4d230f5328cfcce7957c2d047f21bb9937642e79aa"
 
-  url "https://downloads.codepros.org/sonny/0.12.30/sonny-desktop_0.12.30_darwin_universal.dmg"
+  url "https://downloads.codepros.org/sonny/0.12.31/sonny-desktop_0.12.31_darwin_universal.dmg"
   name "Sonny"
   desc "Desktop app for the Sonny AI coding agent"
   homepage "https://codepros.org/"

@@ -7,28 +7,28 @@
 class Sonny < Formula
   desc "Interactive CLI and API server for testing prompt packs with LLM providers"
   homepage "https://codepros.org/"
-  version "0.12.33"
+  version "0.12.34"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://downloads.codepros.org/sonny/0.12.33/sonny_0.12.33_darwin_arm64.tar.gz"
-      sha256 "9d81b399aac59fcbf7080c98cfb2edd37b4398fbd6ef7ca1d3d528e1c2dea68b"
+      url "https://downloads.codepros.org/sonny/0.12.34/sonny_0.12.34_darwin_arm64.tar.gz"
+      sha256 "c4cf9de6ee578c1f7692be1a9ac64b98f7e99cebdefbfb7ea16a771f464e96e6"
     end
     on_intel do
-      url "https://downloads.codepros.org/sonny/0.12.33/sonny_0.12.33_darwin_amd64.tar.gz"
-      sha256 "a5566de26db41fae01bb1c3434b98e35fe83481598b29f24d4e7465024f39132"
+      url "https://downloads.codepros.org/sonny/0.12.34/sonny_0.12.34_darwin_amd64.tar.gz"
+      sha256 "6f23e971ede6a2fa170530fb22899d7b08f10e4b6cf2ad3297af98674ee77651"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.codepros.org/sonny/0.12.33/sonny_0.12.33_linux_arm64.tar.gz"
-      sha256 "37ebe4b7e0d43ae23d659117dd8fef227ae0011867db494573ec8fa0cbaa9439"
+      url "https://downloads.codepros.org/sonny/0.12.34/sonny_0.12.34_linux_arm64.tar.gz"
+      sha256 "b5591fe660b8dc012685c4e8e3d009bd9147fc1e243d87f5c87a55c5b54cc675"
     end
     on_intel do
-      url "https://downloads.codepros.org/sonny/0.12.33/sonny_0.12.33_linux_amd64.tar.gz"
-      sha256 "f05a918b4c1e4b12e5798c371e1221ffe750bb492cdff38b76a35a5d11546a80"
+      url "https://downloads.codepros.org/sonny/0.12.34/sonny_0.12.34_linux_amd64.tar.gz"
+      sha256 "31d687d062a9a7f3bb1c3c484cc2e00231298d6300cdc9fcb5fd175f25f1295c"
     end
   end
 

@@ -7,28 +7,28 @@
 class McpAtlassian < Formula
   desc "CodePros mcp-atlassian MCP server"
   homepage "https://gitlab.devnw.com/sonny/mcp-atlassian"
-  version "0.1.3"
+  version "0.1.4"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://downloads.codepros.org/mcp-atlassian/0.1.3/mcp-atlassian_0.1.3_darwin_arm64.tar.gz"
-      sha256 "ede5db4f728ce2ff7b001a9537f70b25589ef9c23f2a56722cbbf6820755e0e2"
+      url "https://downloads.codepros.org/mcp-atlassian/0.1.4/mcp-atlassian_0.1.4_darwin_arm64.tar.gz"
+      sha256 "d2c0ef45a696c25984307c898354d29e3adabe0f75c97e697ab75d509e3a51ea"
     end
     on_intel do
-      url "https://downloads.codepros.org/mcp-atlassian/0.1.3/mcp-atlassian_0.1.3_darwin_amd64.tar.gz"
-      sha256 "7ef380b3d466dd0e486ddf32236b0fb53fae97955e45e0e0d577d2f8fee8292a"
+      url "https://downloads.codepros.org/mcp-atlassian/0.1.4/mcp-atlassian_0.1.4_darwin_amd64.tar.gz"
+      sha256 "f5dd574d71c4d7f739cb5a2f19cdd21a8ebe8a5f8b1e6241687c8647ded97041"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.codepros.org/mcp-atlassian/0.1.3/mcp-atlassian_0.1.3_linux_arm64.tar.gz"
-      sha256 "6030c9d705a87810be28cfc553a341aca4d0fe18ea6db1ca2a89b8d448a873eb"
+      url "https://downloads.codepros.org/mcp-atlassian/0.1.4/mcp-atlassian_0.1.4_linux_arm64.tar.gz"
+      sha256 "a049db7a19225ce7a547cba37fb42d8f6cd993ed62ed3cc389f07e2f0db86247"
     end
     on_intel do
-      url "https://downloads.codepros.org/mcp-atlassian/0.1.3/mcp-atlassian_0.1.3_linux_amd64.tar.gz"
-      sha256 "c870b770985054cc5854b97db79f4da0213df412d969ff29af6c2d0eb49c0dab"
+      url "https://downloads.codepros.org/mcp-atlassian/0.1.4/mcp-atlassian_0.1.4_linux_amd64.tar.gz"
+      sha256 "23199543f520f32a8ad31f6b93cd6a6f8c82382a896fc759f4e3c9f45397d3bf"
     end
   end
 

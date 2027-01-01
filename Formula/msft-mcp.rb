@@ -7,28 +7,28 @@
 class MsftMcp < Formula
   desc "CodePros mcp-msft MCP server"
   homepage "https://gitlab.devnw.com/sonny/mcp-msft"
-  version "0.1.6"
+  version "0.1.7"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://downloads.codepros.org/msft-mcp/0.1.6/msft-mcp_0.1.6_darwin_arm64.tar.gz"
-      sha256 "b0bc7ee745054b0aa1367443473f517d0c3a39ad2a6965993c4eeba49f8881bd"
+      url "https://downloads.codepros.org/msft-mcp/0.1.7/msft-mcp_0.1.7_darwin_arm64.tar.gz"
+      sha256 "bde99e27c425e14b5a064faa260ca0a7dfaf826a83c095e1558c140e6503427e"
     end
     on_intel do
-      url "https://downloads.codepros.org/msft-mcp/0.1.6/msft-mcp_0.1.6_darwin_amd64.tar.gz"
-      sha256 "9d8bf97be6dd7814becdf18888dc3d0ef53546bb8bd1f5d7d50a363d61d1da83"
+      url "https://downloads.codepros.org/msft-mcp/0.1.7/msft-mcp_0.1.7_darwin_amd64.tar.gz"
+      sha256 "0711a4d210944abeca01711fbe65cfe7a7543bddf18d92cddc1e13add6f2b268"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.codepros.org/msft-mcp/0.1.6/msft-mcp_0.1.6_linux_arm64.tar.gz"
-      sha256 "f0200b64723b1da950b47b93fd07b50c93adc41422b9b91835c9c8d8a262d862"
+      url "https://downloads.codepros.org/msft-mcp/0.1.7/msft-mcp_0.1.7_linux_arm64.tar.gz"
+      sha256 "882318db2af846921ce5048cd7eecc76b7f371d604b6645bebc8bbff6e874e2c"
     end
     on_intel do
-      url "https://downloads.codepros.org/msft-mcp/0.1.6/msft-mcp_0.1.6_linux_amd64.tar.gz"
-      sha256 "3876a527adf984cb30a7339f823843b3976bced2d7384a1b194b07b228e3e6ae"
+      url "https://downloads.codepros.org/msft-mcp/0.1.7/msft-mcp_0.1.7_linux_amd64.tar.gz"
+      sha256 "dc80c3a3cd3e6f7ce3920089cb635fb46afabbecbd1a3d5ff63614f4ab64fe5d"
     end
   end
 
